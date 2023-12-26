@@ -1,0 +1,1 @@
+In this chapter, we mainly discuss about etherum layer 2 infomation, including starknet, polygon, optimisim and so on.
